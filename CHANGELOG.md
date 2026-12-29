@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0 (2026-12-29)
+
+- New Traditional Chinese interface
+- The privacy note on the empty chat page is clearer
+- Android version from our website: the home page tells you when a newer version is out
+- Needs Android 9 or later on a 64-bit ARM phone. Fully tested only on an Honor phone with 12 GB of memory; others may be slow or may not work
+
 ## 2.0.0 (2026-12-25)
 
 - A new look with three places: Practice, Talk and Sentences, the same as on iPhone
