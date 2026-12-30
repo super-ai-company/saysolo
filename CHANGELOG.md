@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.1 (2026-12-30)
+
+- Android: after "download later" nothing downloads by itself; tap the note to download
+- Android: full text on small screens with large type; no white flash at start
+- Needs Android 9 or later on a 64-bit ARM phone. Fully tested only on an Honor phone with 12 GB of memory; others may be slow or may not work
+
 ## 3.0.0 (2026-12-30)
 
 - Practice grows to 40 scenes and 1,200 sentences in three levels
