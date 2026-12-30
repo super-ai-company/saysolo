@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1 (2026-12-30)
+
+- iPhone and Google Play versions: the app tells you when a new version is out
+- Needs Android 9 or later on a 64-bit ARM phone. Fully tested only on an Honor phone with 12 GB of memory; others may be slow or may not work
+
 ## 2.1.0 (2026-12-29)
 
 - New Traditional Chinese interface
