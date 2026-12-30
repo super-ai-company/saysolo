@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.0 (2026-12-30)
+
+- Practice grows to 40 scenes and 1,200 sentences in three levels
+- Scenes are grouped on the home page; sentences under 80 points go to a review list
+- A goal of 10 sentences a day with a streak; your records stay
+- Needs Android 9 or later on a 64-bit ARM phone. Fully tested only on an Honor phone with 12 GB of memory; others may be slow or may not work
+
 ## 2.1.1 (2026-12-30)
 
 - iPhone and Google Play versions: the app tells you when a new version is out
