@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.2.0 (2026-12-31)
+
+- All 40 scenes now have a picture; the first start asks for your own language, then the one you want to speak
+- Thai: choose ครับ (men) or ค่ะ (women), and the sentences, the romanization and the example change with it
+- Listening with earphones does not start until they are connected, so a translation never comes out of the phone speaker
+- When a call interrupts, the app says so; the main keys stay in view with large letters and on small screens
+- Safer: kept sentences are never lost when a file cannot be read, and correcting an older sentence changes that day only
+- Needs Android 9 or later on a 64-bit ARM phone; phones with little memory may be slow or may not work
+
 ## 3.1.0 (2026-12-31)
 
 - Hear yourself: after a score, play back what you said and compare it with the example. The recording stays in memory and is cleared when you move on
