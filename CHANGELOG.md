@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.2.1 (2027-01-01)
+
+- One pass mark, 85: a pass goes straight to the next sentence, anything below comes back in Review
+- I'm and I am, can't and cannot count as the same words and no longer cost points
+- Undo stays within reach when another panel opens right after deleting a sentence
+- While files are still downloading the home button says Listen, and turns into practice when they are ready
+- Saving a sentence has one name everywhere, the example says when it is your turn, and the other person’s key also names their language in yours
+
 ## 3.2.0 (2026-12-31)
 
 - All 40 scenes now have a picture; the first start asks for your own language, then the one you want to speak
