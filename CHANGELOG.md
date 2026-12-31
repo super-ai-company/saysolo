@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.1.0 (2026-12-31)
+
+- Hear yourself: after a score, play back what you said and compare it with the example. The recording stays in memory and is cleared when you move on
+- An easier first sentence: listen, read along, see your score, with missed words marked
+- After a round, see your average and practice the missed sentences again in one tap
+- Thai romanization shows tones and vowel length; conversations show who said what, and problems come with a next step
+- Needs Android 9 or later on a 64-bit ARM phone; phones with little memory may be slow or may not work
+
 ## 3.0.1 (2026-12-30)
 
 - Android: after "download later" nothing downloads by itself; tap the note to download
