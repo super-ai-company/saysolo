@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.2.2 (2027-01-01)
+
+- Close the app in the middle of a download and open it again: the progress goes on instead of falling back
+- Chinese words are no longer cut in two at the end of a line
+- In face-to-face translation, common Chinese place words heard as a word that sounds the same are put right
+- The score now says Passed in words, and missed words and hints are easier to read
+
 ## 3.2.1 (2027-01-01)
 
 - One pass mark, 85: a pass goes straight to the next sentence, anything below comes back in Review
