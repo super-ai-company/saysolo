@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.3 (2027-01-01)
+
+- The home page says how much there is, 40 scenes and 1,200 sentences, and lists every scene
+- Each scene shows all its 30 sentences in 3 levels, not only the 10 of the level you are on
+- The list behind “1 / 10” shows all three levels; tap any sentence to practise it
+
 ## 3.2.2 (2027-01-01)
 
 - Close the app in the middle of a download and open it again: the progress goes on instead of falling back
