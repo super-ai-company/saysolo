@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.0 (2027-01-02)
+
+- 100 scenes instead of 40, and 3,000 sentences instead of 1,200, in all 12 languages
+- Two new groups: Home and neighbours (neighbours, children, pets, cooking, cleaning, repairs) and Serving customers (waiter, shop clerk, front desk, driver, complaints, trade fair)
+- New scenes in the other five groups too, and every scene has its own picture
+
 ## 3.2.3 (2027-01-01)
 
 - The home page says how much there is, 40 scenes and 1,200 sentences, and lists every scene
